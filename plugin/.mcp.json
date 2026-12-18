@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dreamd": {
+      "command": "dreamd",
+      "args": ["mcp"]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "dreamd",
+  "owner": {
+    "name": "shubhanshukumar01",
+    "url": "https://github.com/shubhanshukumar01"
+  },
+  "metadata": {
+    "description": "Memory that dreams: episodic + derived memory for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "dreamd",
+      "source": "./plugin",
+      "description": "Records your Claude Code sessions and dreams them into markdown memory that loads at the start of every session."
+    }
+  ]
+}

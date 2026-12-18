@@ -1,0 +1,14 @@
+{
+  "name": "dreamd",
+  "displayName": "dreamd",
+  "version": "0.1.0",
+  "description": "Memory that dreams. Records your Claude Code sessions and consolidates them into markdown memory that loads at the start of every session. Requires the dreamd Python package.",
+  "author": {
+    "name": "shubhanshukumar01",
+    "url": "https://github.com/shubhanshukumar01"
+  },
+  "homepage": "https://github.com/shubhanshukumar01/dreamd",
+  "repository": "https://github.com/shubhanshukumar01/dreamd",
+  "license": "MIT",
+  "keywords": ["memory", "agents", "self-improving", "mcp"]
+}

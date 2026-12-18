@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [{ "type": "command", "command": "dreamd", "args": ["hook", "SessionStart"], "timeout": 15 }] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "dreamd", "args": ["hook", "UserPromptSubmit"], "timeout": 10, "async": true }] }
+    ],
+    "PostToolUse": [
+      { "hooks": [{ "type": "command", "command": "dreamd", "args": ["hook", "PostToolUse"], "timeout": 30, "async": true }] }
+    ],
+    "PostToolUseFailure": [
+      { "hooks": [{ "type": "command", "command": "dreamd", "args": ["hook", "PostToolUseFailure"], "timeout": 30, "async": true }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "dreamd", "args": ["hook", "Stop"], "timeout": 30, "async": true }] }
+    ],
+    "SessionEnd": [
+      { "hooks": [{ "type": "command", "command": "dreamd", "args": ["hook", "SessionEnd"], "timeout": 30, "async": true }] }
+    ]
+  }
+}
